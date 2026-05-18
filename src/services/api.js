@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL:"https://job-portal-backend-springboot-3.onrender.com/api"
+  baseURL:https://job-portal-backend-kna6.onrender.com
 });
 
 api.interceptors.request.use((config) => {
