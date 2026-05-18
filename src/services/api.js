@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: "https://job-portal-orcin-nu-86.vercel.app",
+  baseURL:" https://job-portal-backend-springboot-1.onrender.com",
 });
 
 api.interceptors.request.use((config) => {
