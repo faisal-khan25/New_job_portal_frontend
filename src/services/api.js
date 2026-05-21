@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "https://job-portal-backend-poco.onrender.com",
+  baseURL:"https://new-backend-job-portal.onrender.com"
 });
 
 api.interceptors.request.use((config) => {
